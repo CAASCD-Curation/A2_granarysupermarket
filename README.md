@@ -22,16 +22,16 @@
 
 ```text
 A2_granarysupermarket/
-├── index.html            # 主站（单文件：结构 + 样式 + 交互）
-├── flyer.html            # 传单页
-├── cases-data.js         # 200 个案例数据（编号、名称、备注、年代、出处等）
-├── product-catalog.js    # 商品化映射（商品名、分类等）
-├── cases_img/            # 案例图片（mid/ 详情大图、thumbs/ 缩略图）
-├── hot_cutouts/          # 热门推荐抠图素材
-├── site_mirror/fonts/    # 本地字体（woff2 + fonts.css）
-├── basket_tex.png        # 购物篮纹理素材
-├── cart-scroll.png       # 购物车素材
-├── granary-logo.jpg      # 标志
-├── 积贮——谷仓叙事路线.pdf / .pptx  # 策展文档
-├── wrangler.jsonc        # Cloudflare Pages 部署配置
-└── README.md             # 项目说明
+├── index.html
+├── flyer.html
+├── cases-data.js
+├── product-catalog.js
+├── cases_img/
+├── hot_cutouts/
+├── site_mirror/fonts/
+├── basket_tex.png
+├── cart-scroll.png
+├── granary-logo.jpg
+├── 积贮——谷仓叙事路线.pdf / .pptx
+├── wrangler.jsonc
+└── README.md
