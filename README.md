@@ -32,6 +32,5 @@ A2_granarysupermarket/
 ├── basket_tex.png
 ├── cart-scroll.png
 ├── granary-logo.jpg
-├── 积贮——谷仓叙事路线.pdf / .pptx
 ├── wrangler.jsonc
 └── README.md
