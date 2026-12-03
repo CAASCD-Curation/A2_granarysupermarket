@@ -21,15 +21,17 @@
 ## 项目结构
 
 ```text
-谷仓/
+A2_granarysupermarket/
 ├── index.html            # 主站（单文件：结构 + 样式 + 交互）
 ├── flyer.html            # 传单页
 ├── cases-data.js         # 200 个案例数据（编号、名称、备注、年代、出处等）
-├── product-catalog.js    # 商品化映射（分类、名称等）
+├── product-catalog.js    # 商品化映射（商品名、分类等）
 ├── cases_img/            # 案例图片（mid/ 详情大图、thumbs/ 缩略图）
 ├── hot_cutouts/          # 热门推荐抠图素材
-├── site_mirror/          # 本地字体与镜像资源
-├── basket_tex.png        # 购物篮纹理等页面素材
+├── site_mirror/fonts/    # 本地字体（woff2 + fonts.css）
+├── basket_tex.png        # 购物篮纹理素材
+├── cart-scroll.png       # 购物车素材
 ├── granary-logo.jpg      # 标志
-├── publish/              # 发布专用优化版（WebP 图片 + CDN 字体）
-└── 谷仓-库存超市 · 策展概念介绍/   # 策展文档素材
+├── 积贮——谷仓叙事路线.pdf / .pptx  # 策展文档
+├── wrangler.jsonc        # Cloudflare Pages 部署配置
+└── README.md             # 项目说明
